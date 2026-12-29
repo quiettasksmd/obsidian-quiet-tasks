@@ -55,7 +55,7 @@ describe("the menu of a folder", () => {
     expect(h.modal.titleEl.textContent).toBe('New list in "Work"');
     await fillIn(h, "Ideas");
     expect(h.file("Work/Ideas")).toBe("# Ideas\n\n");
-    expect(rows(h)).toEqual(["Home", "Work", "Plan", "Ideas"]);
+    expect(rows(h)).toEqual(["Home", "Work", "Ideas", "Plan"]);
     expect(h.notices.at(-1)).toBe('Created "Work/Ideas"');
   });
 

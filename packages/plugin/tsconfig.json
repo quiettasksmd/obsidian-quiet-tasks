@@ -6,6 +6,6 @@
     "types": ["node"],
     "outDir": "dist"
   },
-  "include": ["src/**/*.ts", "src/**/*.svelte", "src/**/*.json", "package.json"],
+  "include": ["dev/**/*.ts", "src/**/*.ts", "src/**/*.svelte", "src/**/*.json", "package.json"],
   "contentMappers": [{ "package": "@sveltejs/ts-content-mapper" }]
 }

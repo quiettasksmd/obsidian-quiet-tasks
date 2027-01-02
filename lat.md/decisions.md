@@ -1565,6 +1565,14 @@ With project references, `tsc -b` reads each package once and passes its declara
 
 `svelte-check` reads Svelte files in TypeScript 7 through `@sveltejs/ts-content-mapper`, listed under `contentMappers` in the `tsconfig.json`. A package with it, or one whose tests import a component, has no `references`, so its check does not wait for `tsc -b`. The plugin has `"type": "module"` like the packages, because the mapper refuses components of a package with another module format.
 
+The plugin's `tsconfig.json` includes `dev/` next to `src/`, so that an export removed from `src/` fails the check when only the web pages use it.
+
+<option outcome="rejected">
+
+A `tsconfig.json` of its own for `dev/`: the pages import the whole plugin, and without `references` the second check would read all of `src/` again.
+
+</option>
+
 <option outcome="rejected">
 
 TypeScript 5 with project references and `svelte-check --incremental`: checking the plugin alone still takes over ten seconds without a cache, as in every CI run.

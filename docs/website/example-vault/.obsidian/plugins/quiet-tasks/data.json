@@ -226,7 +226,6 @@
     "day": "2026-12-30",
     "skips": []
   },
-  "showDayComplete": true,
   "restDays": [],
   "allowMissedDay": false,
   "dayOffTag": "",

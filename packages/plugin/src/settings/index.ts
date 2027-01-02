@@ -196,8 +196,6 @@ export interface QxSettings extends TaskStoreSettings, TaskViewSettings {
   whatNowManualOrder: ManualOrderChoice;
   /** "What now?": the tasks skipped with "Not now" and "Later today" on the day they were skipped; not in the settings tab */
   whatNowSkips: WhatNowSkips;
-  /** Show the line "Day complete · N done" in today's card of "My day" while today is complete */
-  showDayComplete: boolean;
   /** Show the evening line "N-day streak · complete a task today to keep it" in today's card while a streak is at risk */
   streakReminder: boolean;
   /** Calendar feeds whose events the planning boards show (page "External calendars") */
@@ -414,7 +412,6 @@ export const DEFAULT_SETTINGS: QxSettings = {
   get whatNowSkips() {
     return { day: "", skips: [] };
   },
-  showDayComplete: true,
   restDays: [],
   allowMissedDay: false,
   dayOffTag: "",

@@ -724,7 +724,6 @@ export default class QxPlugin extends Plugin implements CommandHost, CaptureHost
     if (typeof loaded.focusLogFile === "string" && loaded.focusLogFile.trim()) settings.focusLogFile = normalizePath(loaded.focusLogFile);
     settings.whatNowManualOrder = toManualOrder(loaded.whatNowManualOrder);
     settings.whatNowSkips = validSkips(loaded.whatNowSkips, today());
-    settings.showDayComplete = loaded.showDayComplete !== false;
     settings.restDays = toRestDays(loaded.restDays);
     settings.allowMissedDay = loaded.allowMissedDay === true;
     settings.dayOffTag = typeof loaded.dayOffTag === "string" && isValidTag(loaded.dayOffTag.replace(/^#/, "")) ? loaded.dayOffTag.replace(/^#/, "") : "";
